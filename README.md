@@ -43,3 +43,9 @@ Les 12 codes HTTP correspondent aux attentes avec cURL. Les scripts JavaScript o
 été vérifiés localement en exécutant leurs assertions sur les réponses cURL avec
 une simulation minimale de l'interface pm : 25 assertions réussies et un contrôle
 de délai échoué si la mesure dépasse 500 ms. L'exécution dans Postman reste à faire.
+<img width="490" height="342" alt="image" src="https://github.com/user-attachments/assets/d294206f-7dd6-47a3-9ba3-e576fafe4a48" />
+<img width="497" height="344" alt="image" src="https://github.com/user-attachments/assets/52f8a071-eee3-47c8-aef1-e3aae7f82772" />
+<img width="491" height="333" alt="image" src="https://github.com/user-attachments/assets/c080be78-b657-4b42-9e6c-6774b8835206" />
+
+
+
